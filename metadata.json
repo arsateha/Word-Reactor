@@ -1,0 +1,6 @@
+{
+  "name": "Vocabulary Cylinder",
+  "description": "An interactive 3D cylinder that rotates continuously between German words and Persian translations every 0.5 seconds, with Spacebar controls to instantly go to the next word.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
